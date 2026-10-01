@@ -183,9 +183,9 @@ The following must be in place:
 - [ ] Code of Conduct defined.
 - [ ] Issues being used on GitHub.
 - [ ] Tasks defined as user stories.
-- [ ] Project integrated with Zube.io.
+- [ ] Project integrated with GitHub projects (Kanban) Or Zube.io.
 - [ ] Kanban/Project Board being used.
-- [ ] Sprint Boards being used.
+- [ ] Evidence of Sprints being used.
 - [ ] Full use cases defined.
 - [ ] Use case diagram created.
 
